@@ -1,6 +1,6 @@
 -- Script de Base de Datos (Migraciones Manuales)
 -- Nota: La aplicación usa GORM AutoMigrate para generar esto automáticamente, 
--- pero este script se adjunta como entregable y referencia de la estructura relacional.
+-- pero se proporciona este script para referencia de la BD
 
 CREATE TABLE users (
     id SERIAL PRIMARY KEY,
