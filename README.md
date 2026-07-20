@@ -57,6 +57,3 @@ Una vez que la aplicación esté corriendo, puedes acceder a la documentación i
 - **Validación de stock**: Antes de crear un recibo, se comprueba la disponibilidad.
 - **Transacciones Seguras**: El descuento de stock y la creación de recibos ocurre en una única transacción SQL `(CreateWithTransaction)` bloqueando concurrentemente `(pessimistic locking)` los productos modificados para evitar condiciones de carrera.
 - **Protección de Contraseñas**: Contraseñas hasheadas con bcrypt y nunca devueltas en JSON.
-
-## Pruebas
-Se pueden realizar pruebas mediante la colección de Postman/Insomnia (ver archivos adjuntos/entregables) o directamente mediante la interfaz de Swagger.
